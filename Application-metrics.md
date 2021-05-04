@@ -6,5 +6,14 @@ With those 2 indicators, user can have a good idea of the application quality he
 
 Bad application quality is often a bad idea to install.
 
-## Example of metrics
+### Example of metrics
 
+![metrics](https://github.com/tangb/cleep/raw/wiki/images/app-metrics.jpg)
+
+### Color signification
+* `green` very good metric (>=9/10)
+* `blue` good metric (>=8/10)
+* `yellow` correct metric (>=7/10)
+* `orange` bad metric (>=6/10)
+* `red` poor metric (>=5/10)
+* `black` really poor metric (<5/10)
